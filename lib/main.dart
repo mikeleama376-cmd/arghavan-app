@@ -7,7 +7,7 @@ import 'package:speech_to_text/speech_to_text.dart' as stt;
 import 'package:youtube_player_flutter/youtube_player_flutter.dart';
 
 // اگر کلید Gemini API دارید اینجا قرار دهید تا داستان‌های کاملاً زنده تولید شود
-const String GEMINI_API_KEY = '';
+const String GEMINI_API_KEY = 'AQ.Ab8RN6JqO7OieG8fDw8-wduJmAdAXIza4cQ8IhkvRGFjKfp3Ew';
 
 void main() {
   runApp(const ArghavanApp());
